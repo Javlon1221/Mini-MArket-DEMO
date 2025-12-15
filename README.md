@@ -17,4 +17,8 @@ If you are developing a production application, we recommend using TypeScript wi
 
 
 
-Assalomu alaykum Meni Jalilov Javlonbek soat 22:30 da boshlab soat 01:45 da tugatdim
+Assalomu alaykum Meni Jalilov Javlonbek soat 22:30 da boshlab soat 01:45 da tugatdim   
+qiyinlik darajasi o'relativ
+
+
+demo:   https://mini-m-arket-demo.vercel.app/
